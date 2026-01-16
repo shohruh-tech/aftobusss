@@ -1,6 +1,6 @@
 import { Select, Box } from "@chakra-ui/react";
 import React from "react";
-import type { Bus } from "./BusCard";
+import type { Bus } from "./BusGrid";
 
 interface Props {
   buses: Bus[];
